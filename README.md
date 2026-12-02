@@ -4,7 +4,9 @@
 | 11/16/2026 | Set Up GitHub |   .2  |
 | 11/18/2026 | Idea Creation and Initial Website Sketch | 4 |
 | 11/19/2026 | ERD Design, and Backend research | 2 |
-| **Total** |                           | **6.2** |
+|11/24/2026 | Continuing design refinement | 1.5 |
+| 11/30/2026 | Features & Front End Refinement | 3.5 |
+| **Total** |                           | **11.2** |
 
 
 ##Initial Design
