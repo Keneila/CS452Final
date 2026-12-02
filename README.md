@@ -7,7 +7,8 @@
 |11/24/2026 | Continuing design refinement | 1.5 |
 | 11/26/2026 | Peer Reviews of current design | 1 |
 | 11/30/2026 | Features & Front End Refinement | 3.5 |
-| **Total** |                           | **12.2** |
+| 12/1/2026 | User Testing | 1 |
+| **Total** |                           | **13.2** |
 
 
 ##Initial Design
