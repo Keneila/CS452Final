@@ -7,7 +7,7 @@
 |11/24/2026 | Continuing design refinement | 1.5 |
 | 11/26/2026 | User Testing of current design | 1 |
 | 11/30/2026 | Features & Front End Refinement | 3.5 |
-| 12/1/2026 | User Testing | 1 |
+| 12/1/2026 | User Testing (Front end only) | 1 |
 | **Total** |                           | **13.2** |
 
 
