@@ -5,8 +5,9 @@
 | 11/18/2026 | Idea Creation and Initial Website Sketch | 4 |
 | 11/19/2026 | ERD Design, and Backend research | 2 |
 |11/24/2026 | Continuing design refinement | 1.5 |
+| 11/26/2026 | Peer Reviews of current design | 1 |
 | 11/30/2026 | Features & Front End Refinement | 3.5 |
-| **Total** |                           | **11.2** |
+| **Total** |                           | **12.2** |
 
 
 ##Initial Design
