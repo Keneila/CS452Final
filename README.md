@@ -9,7 +9,8 @@
 | 11/30/2026 | Features & Front End Refinement | 3.5 |
 | 12/1/2026 | User Testing (Front end only) | 1 |
 | 12/3/2026 | More Frontend design and prep for backend work | 3 |
-| **Total** |                           | **16.2** |
+| 12/3/2026 | Starting to figure out prediction stuff | 2 |
+| **Total** |                           | **18.2** |
 
 
 ##Initial Design
