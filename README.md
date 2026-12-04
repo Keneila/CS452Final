@@ -10,7 +10,8 @@
 | 12/1/2026 | User Testing (Front end only) | 1 |
 | 12/3/2026 | More Frontend design and prep for backend work | 3 |
 | 12/3/2026 | Starting to figure out prediction stuff | 2 |
-| **Total** |                           | **18.2** |
+|12/3/2026 | Insights Page | 1 |
+| **Total** |                           | **19.2** |
 
 
 ##Initial Design
