@@ -11,7 +11,8 @@
 | 12/3/2026 | More Frontend design and prep for backend work | 3 |
 | 12/3/2026 | Starting to figure out prediction stuff | 2 |
 |12/3/2026 | Insights Page | 1 |
-| **Total** |                           | **19.2** |
+| 12/4/2026 | Postgres DAOs and continuing refinement on data set up | 3 |
+| **Total** |                           | **22.2** |
 
 
 ##Initial Design
