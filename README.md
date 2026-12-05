@@ -13,7 +13,8 @@
 |12/3/2026 | Insights Page | 1 |
 | 12/4/2026 | Postgres DAOs and continuing refinement on data set up | 3 |
 | 12/4/2026 | Pain Tracking initial set up | 2 |
-| **Total** |                           | **24.2** |
+| 12/4/2026 | Pain Tracking design refinement | 2 |
+| **Total** |                           | **26.2** |
 
 
 ##Initial Design
