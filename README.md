@@ -12,7 +12,8 @@
 | 12/3/2026 | Starting to figure out prediction stuff | 2 |
 |12/3/2026 | Insights Page | 1 |
 | 12/4/2026 | Postgres DAOs and continuing refinement on data set up | 3 |
-| **Total** |                           | **22.2** |
+| 12/4/2026 | Pain Tracking initial set up | 2 |
+| **Total** |                           | **24.2** |
 
 
 ##Initial Design
