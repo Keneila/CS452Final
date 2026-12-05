@@ -14,7 +14,8 @@
 | 12/4/2026 | Postgres DAOs and continuing refinement on data set up | 3 |
 | 12/4/2026 | Pain Tracking initial set up | 2 |
 | 12/4/2026 | Pain Tracking design refinement | 2 |
-| **Total** |                           | **26.2** |
+| 12/5/2026 | Refining habit and symptom logs in general, as well as creating reports | 2 |
+| **Total** |                           | **28.2** |
 
 
 ##Initial Design
