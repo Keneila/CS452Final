@@ -1,0 +1,1 @@
+My project was creating a menstrual cycle manager app. The main purpose of the app was to predict both when each phase of the cycle would happen, but also what symptoms someone might experience, such as pain level, and also give them insights into how to manage any symptoms.
