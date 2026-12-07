@@ -2,3 +2,7 @@ My project was creating a menstrual cycle manager app. The main purpose of the a
 
 
 <img width="2800" height="5835" alt="menstrual-manager-database" src="https://github.com/user-attachments/assets/131bfcbb-e4b4-4d2e-84e2-628848cbef5d" />
+
+I learned quite a lot while working on this project. One of the biggest things was the differences between working on a website and an app. To start out, I initially made the project as a website, made to emulate a phone screen, but websites were what I was familiar with. Then when I had most of the app structure I used AI to recreate it as a phone app with React Native. I learned about Expo Go, and also the limits of App design and testing for iPhone vs Android. Thankfully I have an Android phone, so app testing was fairly streamlined for me.
+
+Another thing I learned about, and am still in the process of learning about, was how predictions based on this type of data might work. I cannot claim to have fully solved this problem as of turning this project in, as I believe it would take real data over an extended period of time in order to test different approaches. However, I have learned enough to be aware of where many of the weaknesses are, such as false correlations with the habits and the symptoms. I believe it will take quite a bit of research and testing in order to minimize those sorts of predictions. 
