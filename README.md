@@ -19,7 +19,8 @@
 | **Total** |                           | **30.5** |
 
 
-##Initial Design
+## Initial Design
+
 My final project is going to be a menstrual cycle manager. I want to provide a site that saves your menstrual cycle pattern, your health habits, and your symptoms, and gives you a prediction of both your menstrual phase is, but also when your other phases are and what symptoms are most likely for you at any time of the month based on your habits.
 1. Profile and cycles:
 <img width="1520" height="829" alt="image" src="https://github.com/user-attachments/assets/eba70134-59a0-405e-9166-4767c9798071" />
