@@ -1,0 +1,20 @@
+{
+  "name": "menstrual-manager",
+  "private": true,
+  "type": "module",
+  "description": "Cycle tracker prototype (model-view-presenter, DAO factory).",
+  "scripts": {
+    "start": "node server/index.js",
+    "start:static": "python -m http.server 5173",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "seed:sql": "node tools/generate-content-seed.mjs",
+    "db:reset": "node tools/reset-db.mjs",
+    "db:reset:test": "node tools/reset-db.mjs --test",
+    "sample-history": "node tools/sample-history.mjs",
+    "build:pages": "node tools/build-pages.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
