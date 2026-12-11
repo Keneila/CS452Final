@@ -6,6 +6,8 @@ My project was creating a menstrual cycle manager app. The main purpose of the a
  
  Full Project Code is within this repository.
 
+ Link to Teams Post: https://teams.cloud.microsoft/l/message/19:b7a9fa30a7b445a086318d36000bc4af@thread.tacv2/1796947381782?tenantId=c6fc6e9b-51fb-48a8-b779-9ee564b40413&groupId=a934451f-d246-405c-b387-774fdd5b47c2&parentMessageId=1796947381782&teamName=CS%20452%20(Fall%202026)%20001&channelName=Report%20-%20Final%20Project&createdTime=1796947381782
+
 <img width="2800" height="5835" alt="menstrual-manager-database" src="https://github.com/user-attachments/assets/131bfcbb-e4b4-4d2e-84e2-628848cbef5d" />
 
 I learned quite a lot while working on this project. One of the biggest things was the differences between working on a website and an app. To start out, I initially made the project as a website, made to emulate a phone screen, but websites were what I was familiar with. Then when I had most of the app structure I used AI to recreate it as a phone app with React Native. I learned about Expo Go, and also the limits of App design and testing for iPhone vs Android. Thankfully I have an Android phone, so app testing was fairly streamlined for me.
