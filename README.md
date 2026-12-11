@@ -16,7 +16,8 @@
 | 12/4/2026 | Pain Tracking design refinement | 2 |
 | 12/5/2026 | Refining habit and symptom logs in general, as well as creating reports | 2 |
 | 12/5/2026 | Making it a phone app and testing | 2.3 |
-| **Total** |                           | **30.5** |
+| 12/6/2026 | Reports and final testing to make the project work | 2 |
+| **Total** |                           | **32.5** |
 
 
 ## Initial Design
